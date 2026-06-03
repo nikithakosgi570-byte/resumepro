@@ -1,0 +1,253 @@
+@import url('https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Poppins:wght@300;400;500;600&display=swap');
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  overflow:hidden;
+}
+
+.hero{
+  min-height:100vh;
+  width:100%;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  overflow:hidden;
+
+  background:
+  radial-gradient(circle at top left,#7c3aed 0%,transparent 30%),
+  radial-gradient(circle at bottom right,#2563eb 0%,transparent 35%),
+  #020617;
+}
+
+.glass-card{
+  width:75%;
+  max-width:1200px;
+  padding:70px;
+  text-align:center;
+
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(25px);
+  border:1px solid rgba(255,255,255,0.15);
+
+  border-radius:40px;
+
+  box-shadow:
+  0 25px 80px rgba(0,0,0,0.4),
+  inset 0 1px 1px rgba(255,255,255,0.2);
+
+  z-index:10;
+}
+
+.badge{
+  display:inline-block;
+  padding:14px 28px;
+  border-radius:999px;
+  border:1px solid rgba(255,255,255,0.15);
+  color:#b794f4;
+  letter-spacing:4px;
+  margin-bottom:35px;
+}
+
+.logo{
+  font-family:'Orbitron',sans-serif;
+  font-size:110px;
+  font-weight:800;
+  color:white;
+  margin-bottom:25px;
+  letter-spacing:4px;
+}
+
+.subtitle{
+  color:#d1d5db;
+  font-size:28px;
+  line-height:1.8;
+  margin-bottom:45px;
+}
+
+.buttons{
+  display:flex;
+  justify-content:center;
+  gap:25px;
+  margin-bottom:60px;
+}
+
+.primary-btn{
+  padding:18px 42px;
+  border:none;
+  border-radius:18px;
+  background:linear-gradient(135deg,#7c3aed,#2563eb);
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+}
+
+.secondary-btn{
+  padding:18px 42px;
+  border-radius:18px;
+  border:1px solid rgba(255,255,255,0.15);
+  background:transparent;
+  color:white;
+  font-size:20px;
+  cursor:pointer;
+}
+
+.features{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+
+.feature{
+  padding:25px;
+  border-radius:20px;
+  background:rgba(255,255,255,0.05);
+  border:1px solid rgba(255,255,255,0.08);
+  color:white;
+  font-size:22px;
+}
+
+.floating{
+  position:absolute;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:rgba(255,255,255,0.08);
+  backdrop-filter:blur(20px);
+
+  border:1px solid rgba(255,255,255,0.1);
+
+  color:white;
+
+  box-shadow:0 15px 35px rgba(0,0,0,0.3);
+}
+
+.resume-doc{
+  width:140px;
+  height:180px;
+  left:4%;
+  top:22%;
+  border-radius:25px;
+  font-size:70px;
+  animation:float1 12s ease-in-out infinite;
+}
+
+.skill-card{
+  width:180px;
+  height:120px;
+  left:8%;
+  bottom:14%;
+  border-radius:20px;
+  text-align:center;
+  line-height:1.8;
+  animation:float2 16s ease-in-out infinite;
+}
+
+.profile-card{
+  width:130px;
+  height:130px;
+  right:7%;
+  top:18%;
+  border-radius:50%;
+  font-size:55px;
+  animation:float3 10s ease-in-out infinite;
+}
+
+.experience-card{
+  width:220px;
+  height:90px;
+  right:6%;
+  bottom:14%;
+  border-radius:20px;
+  font-size:22px;
+  animation:float4 18s ease-in-out infinite;
+}
+
+.education-card{
+  width:220px;
+  height:90px;
+  left:22%;
+  top:12%;
+  border-radius:20px;
+  font-size:22px;
+  animation:float5 14s ease-in-out infinite;
+}
+
+.ats-card{
+  width:120px;
+  height:120px;
+  right:20%;
+  top:10%;
+  border-radius:20px;
+  font-size:32px;
+  font-weight:800;
+  animation:float6 20s ease-in-out infinite;
+}
+
+@keyframes float1{
+  0%{transform:translate(0,0) rotate(0deg);}
+  50%{transform:translate(120px,-80px) rotate(15deg);}
+  100%{transform:translate(0,0) rotate(0deg);}
+}
+
+@keyframes float2{
+  0%{transform:translate(0,0);}
+  50%{transform:translate(180px,-120px);}
+  100%{transform:translate(0,0);}
+}
+
+@keyframes float3{
+  0%{transform:translate(0,0);}
+  50%{transform:translate(-150px,100px);}
+  100%{transform:translate(0,0);}
+}
+
+@keyframes float4{
+  0%{transform:translate(0,0);}
+  50%{transform:translate(-220px,-100px);}
+  100%{transform:translate(0,0);}
+}
+
+@keyframes float5{
+  0%{transform:translate(0,0);}
+  50%{transform:translate(140px,120px);}
+  100%{transform:translate(0,0);}
+}
+
+@keyframes float6{
+  0%{transform:translate(0,0) rotate(0deg);}
+  50%{transform:translate(-180px,150px) rotate(360deg);}
+  100%{transform:translate(0,0) rotate(0deg);}
+}
+
+@media(max-width:900px){
+
+  .logo{
+    font-size:55px;
+  }
+
+  .subtitle{
+    font-size:20px;
+  }
+
+  .glass-card{
+    width:92%;
+    padding:40px;
+  }
+
+  .features{
+    grid-template-columns:1fr 1fr;
+  }
+
+  .floating{
+    display:none;
+  }
+}
